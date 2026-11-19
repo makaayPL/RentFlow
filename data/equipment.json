@@ -1,0 +1,74 @@
+[
+  {
+    "id": "EQP-001",
+    "name": "Laptop Dell Latitude 5440",
+    "category": "LAPTOP",
+    "available": true
+  },
+  {
+    "id": "EQP-002",
+    "name": "Laptop Lenovo ThinkPad E14",
+    "category": "LAPTOP",
+    "available": false
+  },
+  {
+    "id": "EQP-003",
+    "name": "Laptop HP ProBook 450",
+    "category": "LAPTOP",
+    "available": false
+  },
+  {
+    "id": "EQP-004",
+    "name": "Projektor Epson EB-W51",
+    "category": "PROJECTOR",
+    "available": true
+  },
+  {
+    "id": "EQP-005",
+    "name": "Projektor BenQ MW560",
+    "category": "PROJECTOR",
+    "available": false
+  },
+  {
+    "id": "EQP-006",
+    "name": "Aparat Canon EOS 250D",
+    "category": "CAMERA",
+    "available": true
+  },
+  {
+    "id": "EQP-007",
+    "name": "Kamera Sony ZV-1F",
+    "category": "CAMERA",
+    "available": false
+  },
+  {
+    "id": "EQP-008",
+    "name": "Mikrofon Rode NT-USB Mini",
+    "category": "AUDIO",
+    "available": true
+  },
+  {
+    "id": "EQP-009",
+    "name": "Rejestrator Zoom H1n",
+    "category": "AUDIO",
+    "available": false
+  },
+  {
+    "id": "EQP-010",
+    "name": "Tablet Samsung Galaxy Tab S9",
+    "category": "TABLET",
+    "available": false
+  },
+  {
+    "id": "EQP-011",
+    "name": "Tablet iPad 10.9",
+    "category": "TABLET",
+    "available": false
+  },
+  {
+    "id": "EQP-012",
+    "name": "Laptop Acer TravelMate P2",
+    "category": "LAPTOP",
+    "available": true
+  }
+]
