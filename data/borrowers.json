@@ -1,0 +1,58 @@
+[
+  {
+    "id": "BOR-001",
+    "first_name": "Anna",
+    "last_name": "Nowak",
+    "email": "anna.nowak@student.wskz.pl",
+    "type": "STUDENT"
+  },
+  {
+    "id": "BOR-002",
+    "first_name": "Jan",
+    "last_name": "Kowalski",
+    "email": "jan.kowalski@student.wskz.pl",
+    "type": "STUDENT"
+  },
+  {
+    "id": "BOR-003",
+    "first_name": "Ewa",
+    "last_name": "Wiśniewska",
+    "email": "ewa.wisniewska@wskz.pl",
+    "type": "EMPLOYEE"
+  },
+  {
+    "id": "BOR-004",
+    "first_name": "Piotr",
+    "last_name": "Zieliński",
+    "email": "piotr.zielinski@student.wskz.pl",
+    "type": "STUDENT"
+  },
+  {
+    "id": "BOR-005",
+    "first_name": "Katarzyna",
+    "last_name": "Lewandowska",
+    "email": "k.lewandowska@wskz.pl",
+    "type": "EMPLOYEE"
+  },
+  {
+    "id": "BOR-006",
+    "first_name": "Michał",
+    "last_name": "Wójcik",
+    "email": "michal.wojcik@student.wskz.pl",
+    "type": "STUDENT"
+  },
+  {
+    "id": "BOR-007",
+    "first_name": "Magdalena",
+    "last_name": "Kamińska",
+    "email": "m.kaminska@student.wskz.pl",
+    "type": "STUDENT"
+  },
+  {
+    "id": "BOR-008",
+    "first_name": "Tomasz",
+    "last_name": "Dąbrowski",
+    "email": "t.dabrowski@wskz.pl",
+    "type": "EMPLOYEE"
+  }
+]

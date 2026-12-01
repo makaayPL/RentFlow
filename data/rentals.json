@@ -1,0 +1,101 @@
+[
+  {
+    "id": "REN-0001",
+    "borrower_id": "BOR-001",
+    "equipment_id": "EQP-001",
+    "start_date": "2026-10-01",
+    "due_date": "2026-10-15",
+    "status": "RETURNED",
+    "returned_at": "2026-10-14"
+  },
+  {
+    "id": "REN-0002",
+    "borrower_id": "BOR-002",
+    "equipment_id": "EQP-004",
+    "start_date": "2026-10-05",
+    "due_date": "2026-10-12",
+    "status": "RETURNED",
+    "returned_at": "2026-10-13"
+  },
+  {
+    "id": "REN-0003",
+    "borrower_id": "BOR-003",
+    "equipment_id": "EQP-006",
+    "start_date": "2026-10-20",
+    "due_date": "2026-11-03",
+    "status": "RETURNED",
+    "returned_at": "2026-11-02"
+  },
+  {
+    "id": "REN-0004",
+    "borrower_id": "BOR-004",
+    "equipment_id": "EQP-002",
+    "start_date": "2026-10-25",
+    "due_date": "2026-11-08",
+    "status": "ACTIVE",
+    "returned_at": null
+  },
+  {
+    "id": "REN-0005",
+    "borrower_id": "BOR-001",
+    "equipment_id": "EQP-008",
+    "start_date": "2026-11-02",
+    "due_date": "2026-11-16",
+    "status": "RETURNED",
+    "returned_at": "2026-11-16"
+  },
+  {
+    "id": "REN-0006",
+    "borrower_id": "BOR-005",
+    "equipment_id": "EQP-010",
+    "start_date": "2026-11-10",
+    "due_date": "2026-11-24",
+    "status": "ACTIVE",
+    "returned_at": null
+  },
+  {
+    "id": "REN-0007",
+    "borrower_id": "BOR-006",
+    "equipment_id": "EQP-007",
+    "start_date": "2026-11-12",
+    "due_date": "2026-11-19",
+    "status": "ACTIVE",
+    "returned_at": null
+  },
+  {
+    "id": "REN-0008",
+    "borrower_id": "BOR-002",
+    "equipment_id": "EQP-003",
+    "start_date": "2026-11-16",
+    "due_date": "2026-11-30",
+    "status": "ACTIVE",
+    "returned_at": null
+  },
+  {
+    "id": "REN-0009",
+    "borrower_id": "BOR-007",
+    "equipment_id": "EQP-005",
+    "start_date": "2026-11-18",
+    "due_date": "2026-12-02",
+    "status": "ACTIVE",
+    "returned_at": null
+  },
+  {
+    "id": "REN-0010",
+    "borrower_id": "BOR-008",
+    "equipment_id": "EQP-009",
+    "start_date": "2026-11-20",
+    "due_date": "2026-12-04",
+    "status": "ACTIVE",
+    "returned_at": null
+  },
+  {
+    "id": "REN-0011",
+    "borrower_id": "BOR-003",
+    "equipment_id": "EQP-011",
+    "start_date": "2026-11-23",
+    "due_date": "2026-12-07",
+    "status": "ACTIVE",
+    "returned_at": null
+  }
+]
